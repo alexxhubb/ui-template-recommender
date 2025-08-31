@@ -1,0 +1,5 @@
+name: ui-template-recommender
+language: python
+python_version: 3.9
+runtime_version: python|3.9
+start_command: streamlit run app.py --server.port 8000 --server.address 0.0.0.0
